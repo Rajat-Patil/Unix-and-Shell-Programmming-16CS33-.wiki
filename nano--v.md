@@ -11,6 +11,7 @@ Command Output explaination: 	View mode (read-only).
                   
 
 2.After accessing the command:
+
                 we cant do any editing, its only read command.
 
 ![](https://github.com/Rajat-Patil/Unix-and-Shell-Programmming-16CS33-/blob/master/Screenshot%20from%202018-09-15%2012-36-28.png?raw=true)
