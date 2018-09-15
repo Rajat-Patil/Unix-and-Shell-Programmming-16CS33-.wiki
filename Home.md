@@ -13,9 +13,9 @@ Command Output explaination: nano text editor which is terminal based is opened.
 
 1.Before opening the nano text editor.
 
-
+![](https://github.com/Rajat-Patil/Unix-and-Shell-Programmming-16CS33-/blob/master/Screenshot%20from%202018-09-15%2012-08-36.png?raw=true)
 
 2.After opening the text editor.
 
-
+![](https://github.com/Rajat-Patil/Unix-and-Shell-Programmming-16CS33-/blob/master/Screenshot%20from%202018-09-15%2012-05-09.png?raw=true)
 
